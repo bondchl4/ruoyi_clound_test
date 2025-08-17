@@ -1,6 +1,7 @@
 # Tomcat
 # Tomcat
 # Tomcat
+# Tomcat
 server: 
   port: 9200
 
@@ -25,5 +26,6 @@ spring:
         # 共享配置
         shared-configs:
           - application-${spring.profiles.active}.${spring.cloud.nacos.config.file-extension}
+
 
 
